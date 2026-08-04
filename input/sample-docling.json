@@ -1,0 +1,145 @@
+{
+  "name": "sample-document",
+  "version": "1.0.0",
+  "description": "Sample Docling JSON — drop this file into the JSON Viewer page to see docling-ts in action offline.",
+  "pages": {
+    "1": { "page_no": 1, "width": 595, "height": 842 },
+    "2": { "page_no": 2, "width": 595, "height": 842 }
+  },
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "label": "section_header",
+      "text": "Docling: Advanced Document Intelligence",
+      "prov": [{ "page_no": 1, "bbox": { "l": 56, "t": 780, "r": 539, "b": 760 } }]
+    },
+    {
+      "self_ref": "#/texts/1",
+      "label": "text",
+      "text": "Docling simplifies document processing by parsing diverse formats — including advanced PDF understanding — and providing seamless integrations with the generative AI ecosystem.",
+      "prov": [{ "page_no": 1, "bbox": { "l": 56, "t": 740, "r": 539, "b": 700 } }]
+    },
+    {
+      "self_ref": "#/texts/2",
+      "label": "section_header",
+      "text": "Key Features",
+      "prov": [{ "page_no": 1, "bbox": { "l": 56, "t": 680, "r": 539, "b": 660 } }]
+    },
+    {
+      "self_ref": "#/texts/3",
+      "label": "text",
+      "text": "Parsing of multiple document formats including PDF, DOCX, PPTX, XLSX, HTML, EPUB, images, and more.",
+      "prov": [{ "page_no": 1, "bbox": { "l": 56, "t": 645, "r": 539, "b": 625 } }]
+    },
+    {
+      "self_ref": "#/texts/4",
+      "label": "text",
+      "text": "Advanced PDF understanding including page layout analysis, reading order detection, table structure recognition, formula extraction, and image classification.",
+      "prov": [{ "page_no": 1, "bbox": { "l": 56, "t": 610, "r": 539, "b": 575 } }]
+    },
+    {
+      "self_ref": "#/texts/5",
+      "label": "text",
+      "text": "A unified, expressive DoclingDocument representation format exported as lossless JSON, Markdown, HTML, and DocTags.",
+      "prov": [{ "page_no": 1, "bbox": { "l": 56, "t": 565, "r": 539, "b": 540 } }]
+    },
+    {
+      "self_ref": "#/texts/6",
+      "label": "section_header",
+      "text": "TypeScript Integration",
+      "prov": [{ "page_no": 1, "bbox": { "l": 56, "t": 510, "r": 539, "b": 490 } }]
+    },
+    {
+      "self_ref": "#/texts/7",
+      "label": "text",
+      "text": "The docling-ts library provides TypeScript type definitions and utility functions that mirror the Docling Core Python library, enabling type-safe access to DoclingDocument objects in JavaScript/TypeScript applications.",
+      "prov": [{ "page_no": 1, "bbox": { "l": 56, "t": 475, "r": 539, "b": 430 } }]
+    },
+    {
+      "self_ref": "#/texts/8",
+      "label": "text",
+      "text": "The @docling/docling-components package provides web components for rendering Docling JSON in the browser without any server-side processing.",
+      "prov": [{ "page_no": 1, "bbox": { "l": 56, "t": 415, "r": 539, "b": 390 } }]
+    },
+    {
+      "self_ref": "#/texts/9",
+      "label": "section_header",
+      "text": "Output Formats",
+      "prov": [{ "page_no": 2, "bbox": { "l": 56, "t": 780, "r": 539, "b": 760 } }]
+    },
+    {
+      "self_ref": "#/texts/10",
+      "label": "text",
+      "text": "Docling exports converted documents in multiple formats: Markdown (.md), HTML, plain text, DocTags, and the native lossless JSON format (DoclingDocument).",
+      "prov": [{ "page_no": 2, "bbox": { "l": 56, "t": 745, "r": 539, "b": 710 } }]
+    },
+    {
+      "self_ref": "#/texts/11",
+      "label": "section_header",
+      "text": "Deployment Options",
+      "prov": [{ "page_no": 2, "bbox": { "l": 56, "t": 680, "r": 539, "b": 660 } }]
+    },
+    {
+      "self_ref": "#/texts/12",
+      "label": "text",
+      "text": "Docling can be used as a Python library, via the docling CLI, or as a REST API service through docling-serve. The TypeScript packages work with any of these deployment options.",
+      "prov": [{ "page_no": 2, "bbox": { "l": 56, "t": 645, "r": 539, "b": 605 } }]
+    },
+    {
+      "self_ref": "#/texts/13",
+      "label": "page_footer",
+      "text": "Docling — IBM Research — MIT License",
+      "prov": [{ "page_no": 1, "bbox": { "l": 56, "t": 40, "r": 539, "b": 25 } }]
+    },
+    {
+      "self_ref": "#/texts/14",
+      "label": "page_footer",
+      "text": "Docling — IBM Research — MIT License",
+      "prov": [{ "page_no": 2, "bbox": { "l": 56, "t": 40, "r": 539, "b": 25 } }]
+    }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "label": "table",
+      "prov": [{ "page_no": 2, "bbox": { "l": 56, "t": 590, "r": 539, "b": 400 } }],
+      "data": {
+        "table_cells": [
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 0, "end_row_offset_idx": 1, "start_col_offset_idx": 0, "end_col_offset_idx": 1, "text": "Package", "column_header": true },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 0, "end_row_offset_idx": 1, "start_col_offset_idx": 1, "end_col_offset_idx": 2, "text": "Server Required?", "column_header": true },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 0, "end_row_offset_idx": 1, "start_col_offset_idx": 2, "end_col_offset_idx": 3, "text": "Description", "column_header": true },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 1, "end_row_offset_idx": 2, "start_col_offset_idx": 0, "end_col_offset_idx": 1, "text": "@docling/docling-core" },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 1, "end_row_offset_idx": 2, "start_col_offset_idx": 1, "end_col_offset_idx": 2, "text": "No" },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 1, "end_row_offset_idx": 2, "start_col_offset_idx": 2, "end_col_offset_idx": 3, "text": "TypeScript types + utilities" },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 2, "end_row_offset_idx": 3, "start_col_offset_idx": 0, "end_col_offset_idx": 1, "text": "@docling/docling-components" },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 2, "end_row_offset_idx": 3, "start_col_offset_idx": 1, "end_col_offset_idx": 2, "text": "No" },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 2, "end_row_offset_idx": 3, "start_col_offset_idx": 2, "end_col_offset_idx": 3, "text": "Web components for rendering JSON" },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 3, "end_row_offset_idx": 4, "start_col_offset_idx": 0, "end_col_offset_idx": 1, "text": "docling-serve" },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 3, "end_row_offset_idx": 4, "start_col_offset_idx": 1, "end_col_offset_idx": 2, "text": "Yes (is the server)" },
+          { "row_span": 1, "col_span": 1, "start_row_offset_idx": 3, "end_row_offset_idx": 4, "start_col_offset_idx": 2, "end_col_offset_idx": 3, "text": "REST API for live conversion" }
+        ],
+        "grid": [
+          [{"text":"Package"}, {"text":"Server Required?"}, {"text":"Description"}],
+          [{"text":"@docling/docling-core"}, {"text":"No"}, {"text":"TypeScript types + utilities"}],
+          [{"text":"@docling/docling-components"}, {"text":"No"}, {"text":"Web components for rendering JSON"}],
+          [{"text":"docling-serve"}, {"text":"Yes (is the server)"}, {"text":"REST API for live conversion"}]
+        ]
+      }
+    }
+  ],
+  "pictures": [],
+  "groups": [],
+  "furniture": [],
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {"$ref": "#/texts/0"}, {"$ref": "#/texts/1"},
+      {"$ref": "#/texts/2"}, {"$ref": "#/texts/3"},
+      {"$ref": "#/texts/4"}, {"$ref": "#/texts/5"},
+      {"$ref": "#/texts/6"}, {"$ref": "#/texts/7"},
+      {"$ref": "#/texts/8"}, {"$ref": "#/texts/9"},
+      {"$ref": "#/texts/10"}, {"$ref": "#/tables/0"},
+      {"$ref": "#/texts/11"}, {"$ref": "#/texts/12"}
+    ]
+  }
+}

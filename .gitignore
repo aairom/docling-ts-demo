@@ -1,0 +1,47 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# .gitignore — Docling TS Demo
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Environment secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# Dependency directories
+node_modules/
+src/client/node_modules/
+
+# Build output
+dist/
+src/client/dist/
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Underscore-prefixed private folders
+_*/
+
+# Large model / binary files
+*.onnx
+*.onnx.data
+*.so
+*.tgz
+*.tar.gz
+*.zip
+*.dylib
+
+# Playwright test artefacts
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# Output documents (generated at runtime) — keep the folder, ignore its contents
+output/*
+!output/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

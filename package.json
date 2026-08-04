@@ -1,0 +1,34 @@
+{
+  "name": "docling-ts-demo",
+  "version": "1.0.0",
+  "description": "Full-stack demonstration application for Docling-TS document intelligence platform",
+  "main": "dist/server/index.js",
+  "scripts": {
+    "dev:server": "tsx watch src/server/index.ts",
+    "dev:client": "npm run dev --prefix src/client",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:client": "npm run build --prefix src/client",
+    "build": "npm run build:server && npm run build:client",
+    "start": "node dist/server/index.js",
+    "test": "tsx src/tests/test.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "docling-sdk": "^2.0.0",
+    "axios": "^1.7.7",
+    "form-data": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^22.5.5",
+    "concurrently": "^9.0.1",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2"
+  }
+}
